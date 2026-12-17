@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SleepTrack</string>
+    <string name="widget_description">Ultima notte e media settimanale del sonno</string>
+</resources>

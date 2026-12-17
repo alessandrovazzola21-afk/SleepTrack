@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema di base: i colori veri li gestisce MaterialTheme in Compose -->
+    <style name="Theme.SleepTrack" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
